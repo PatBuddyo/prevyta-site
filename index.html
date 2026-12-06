@@ -12,23 +12,23 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.png">
 <style>
-@font-face{font-family:"Inter Tight";font-weight:300;font-style:normal;font-display:swap;src:url(inter-tight-latin-300-normal.woff2) format("woff2")}
-@font-face{font-family:"Inter Tight";font-weight:300;font-style:italic;font-display:swap;src:url(inter-tight-latin-300-italic.woff2) format("woff2")}
-@font-face{font-family:"Inter Tight";font-weight:400;font-style:normal;font-display:swap;src:url(inter-tight-latin-400-normal.woff2) format("woff2")}
-@font-face{font-family:"Inter Tight";font-weight:500;font-style:normal;font-display:swap;src:url(inter-tight-latin-500-normal.woff2) format("woff2")}
-@font-face{font-family:"JetBrains Mono";font-weight:400;font-style:normal;font-display:swap;src:url(jetbrains-mono-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Bodoni Moda";font-weight:400 900;font-style:normal;font-display:swap;src:url(assets/fonts/bodoni-moda-latin-normal.woff2) format("woff2")}
+@font-face{font-family:"Bodoni Moda";font-weight:400 900;font-style:italic;font-display:swap;src:url(assets/fonts/bodoni-moda-latin-italic.woff2) format("woff2")}
+@font-face{font-family:"Jost";font-weight:100 900;font-style:normal;font-display:swap;src:url(assets/fonts/jost-latin-normal.woff2) format("woff2")}
+@font-face{font-family:"Jost";font-weight:100 900;font-style:italic;font-display:swap;src:url(assets/fonts/jost-latin-italic.woff2) format("woff2")}
 
+/* Prevyta Design — tokens */
 :root{
-  --ink:#0E2A33; --ink-soft:#4C5F63; --muted:#7A6A5F;
-  --cream:#F7F1EA; --peach:#EBD5C8; --sand:#E2CDBF;
-  --lime:#D3EE6A; --lime-deep:#B9DA45; --line:rgba(255,255,255,.75);
+  --foret:#1E2B26; --lin:#F5F1EA; --perle:#C5D85A; --olive:#5C6B4A;
+  --argile:#ECE6DC; --peche:#F0DCCD; --peche-light:#F3E1D3; --line:#D8D0C3;
+  --font-display:"Bodoni Moda",Didot,Georgia,serif; --font-sans:Jost,Helvetica,Arial,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%}
-body{background:var(--cream)}
+body{background:var(--lin)}
 .page{
-  font-family:"Inter Tight",system-ui,sans-serif;font-weight:300;color:var(--ink);
-  background:#F4ECE4 url(fond.jpg) 62% center/cover no-repeat;
+  font-family:var(--font-sans);font-weight:400;color:var(--foret);
+  background:var(--lin) url(fond.jpg) 62% center/cover no-repeat;
   overflow:hidden;-webkit-font-smoothing:antialiased;
   position:relative;min-height:100vh;display:flex;flex-direction:column}
 
@@ -39,33 +39,34 @@ body{background:var(--cream)}
 /* ---------- Contenu ---------- */
 main{position:relative;z-index:1;flex:1;width:100%;max-width:1240px;margin:0;padding:clamp(24px,3.5vw,48px) clamp(20px,4vw,64px) 48px}
 .logo{display:block;width:min(560px,82vw);height:auto;margin-left:-6px}
-.label{margin-top:clamp(36px,5vw,56px);font-family:"JetBrains Mono",monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
+.label{margin-top:clamp(36px,5vw,56px);font-size:13px;line-height:1.4;letter-spacing:.28em;text-transform:uppercase;color:var(--olive)}
 .label span{white-space:nowrap}
-h1{margin-top:22px;font-weight:500;font-size:clamp(38px,5.2vw,68px);line-height:1.04;letter-spacing:-.02em;max-width:12ch}
-.en-title{margin-top:12px;font-style:italic;font-weight:300;font-size:clamp(19px,2vw,24px);color:var(--muted)}
-.text{margin-top:28px;max-width:34rem;font-size:clamp(17px,1.5vw,19px);line-height:1.55}
-.text.en{margin-top:16px;font-style:italic;color:var(--muted);font-size:clamp(15px,1.35vw,17px)}
+h1{margin-top:22px;font-family:var(--font-display);font-weight:400;font-size:clamp(40px,5.2vw,68px);line-height:1.1;max-width:12ch}
+.en-title{margin-top:12px;font-family:var(--font-display);font-style:italic;font-weight:400;font-size:clamp(20px,2vw,26px);color:var(--olive)}
+.text{margin-top:28px;max-width:34rem;font-size:clamp(17px,1.5vw,18px);line-height:1.55}
+.text.en{margin-top:16px;color:var(--olive);font-size:clamp(15px,1.35vw,16px)}
 .cta{display:inline-flex;align-items:center;gap:12px;margin-top:40px;padding:18px 30px;border-radius:999px;
-  background:var(--lime);color:var(--ink);text-decoration:none;font-weight:500;font-size:17px;
-  box-shadow:0 0 0 6px rgba(211,238,106,.28),0 10px 30px -12px rgba(120,150,20,.55);transition:transform .2s,box-shadow .2s}
-.cta:hover{transform:translateY(-1px);box-shadow:0 0 0 8px rgba(211,238,106,.32),0 14px 34px -12px rgba(120,150,20,.6)}
+  background:var(--foret);color:var(--lin);text-decoration:none;font-weight:400;font-size:16px;
+  box-shadow:0 12px 30px rgba(30,43,38,.12);transition:transform .2s,background .2s}
+.cta:hover{transform:translateY(-1px);background:var(--olive)}
 .cta svg{width:18px;height:18px}
-footer{position:relative;z-index:1;text-align:left;padding:34px clamp(20px,4vw,64px) 16px;margin-top:-40px;font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.08em;color:#6E7472;line-height:1.7;background:linear-gradient(180deg,rgba(250,246,238,0) 0%,rgba(250,246,238,.85) 45%,#FAF6EE 100%)}
-footer a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(14,42,51,.25)}
+footer{position:relative;z-index:1;text-align:left;padding:34px clamp(20px,4vw,64px) 16px;margin-top:-40px;font-size:11px;letter-spacing:.08em;color:var(--olive);line-height:1.7;background:linear-gradient(180deg,rgba(245,241,234,0) 0%,rgba(245,241,234,.85) 45%,var(--lin) 100%)}
+footer a{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}
+footer a:hover{color:var(--foret)}
 footer .sep{opacity:.5;margin:0 .5em}
 
 /* ---------- Téléphone ---------- */
 @media (max-width:700px){
-  .page{background:radial-gradient(70% 40% at 20% 8%,#FBF8F4 0%,rgba(251,248,244,0) 70%),linear-gradient(170deg,#F6EFE7 0%,#EEDDD0 60%,#E8D3C5 100%)}
+  .page{background:radial-gradient(70% 40% at 20% 8%,#FFFFFF 0%,rgba(255,255,255,0) 70%),linear-gradient(170deg,var(--lin) 0%,var(--peche-light) 60%,var(--peche) 100%)}
   .strip{display:block;position:absolute;width:76vw;right:-20vw;top:190px;opacity:.95}
   main{padding-bottom:60px}
-  footer{font-size:9.5px}
+  footer{font-size:10.5px}
   .logo{width:78vw}
-  .label{font-size:11.5px;letter-spacing:.12em}
+  .label{font-size:12px;letter-spacing:.2em}
   .label span{display:block}
   .label .dot{display:none}
   h1{max-width:10ch}
-  .cta{display:flex;justify-content:center;width:100%;padding:20px 24px;font-size:18px}
+  .cta{display:flex;justify-content:center;width:100%;padding:20px 24px;font-size:17px}
   footer .line{display:block}
   footer .sep.hide-m{display:none}
 }

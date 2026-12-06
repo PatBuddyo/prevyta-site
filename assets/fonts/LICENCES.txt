@@ -1,1 +1,1 @@
-Polices / Fonts: Source Serif 4, Figtree, IBM Plex Mono — SIL Open Font License 1.1 (via Fontsource).
+Polices / Fonts: Bodoni Moda, Jost — SIL Open Font License 1.1 (via Google Fonts, auto-hébergées / self-hosted).
