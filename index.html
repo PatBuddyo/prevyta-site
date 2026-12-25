@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="fr"><head>
-<!-- prevyta.com · Version du 25/12/2026 à 12h41 -->
+<!-- prevyta.com · Version du 25/12/2026 à 12h45 -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Prevyta — Un temps d'avance · One step ahead</title>
@@ -130,7 +130,7 @@ function opening(){
  const skip=()=>{if(x<0&&t>.3){x=0;const B=logo.getBoundingClientRect();mark.style.transform='none';const A=mark.getBoundingClientRect();to=[B.left-A.left,B.top-A.top,B.width/A.width]}};
  const key=e=>{if(e.metaKey||e.ctrlKey||e.altKey||e.key==='Shift')return;skip()};
  box.addEventListener('click',skip);box.addEventListener('wheel',skip,{passive:true});box.addEventListener('touchmove',skip,{passive:true});addEventListener('keydown',key);
- const step=()=>{const n=now(),raw=last?n-last:.016;last=n;const dt=Math.min(raw,slow>.09?.4:1/18);t+=dt;if(x>=0)x+=dt;if(++fr>20)slow+=(Math.min(raw,.1)-slow)*.04;
+ const step=()=>{if(!fr)box.style.animation='none';const n=now(),raw=last?n-last:.016;last=n;const dt=Math.min(raw,slow>.09?.4:1/18);t+=dt;if(x>=0)x+=dt;if(++fr>20)slow+=(Math.min(raw,.1)-slow)*.04;
   if(t>5.7)skip();const j=x<0?0:ss(0,.9,x),mx=(a,b)=>Math.max(a,b);
   const bl=mx(ss(1.7,4.4,t),j),li=(1-ss(2,4.8,t))*(1-j),bA=(1-ss(2.6,4.9,t))*(1-j),lk=mx(ss(2.5,4.9,t),j),ex=clamp(x/2.5),show=mx(ss(2.9,4.5,t),x<0?0:ss(0,.6,x)),drop=mx(ss(3.5,5.2,t),x<0?0:ss(0,.7,x));
   T+=dt*(.15*(1-ss(.2,4.2,t))+.010);
